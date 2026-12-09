@@ -4,8 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Malkiat Singh — Elite Web Designer & Front-End Developer</title>
-    
-    <!-- Tailwind CSS CDN -->
+
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -13,16 +12,7 @@
             theme: {
                 extend: {
                     colors: {
-                        cyber: {
-                            bg: '#080B11',
-                            card: '#0F1420',
-                            cardHover: '#161D2F',
-                            violet: '#8B5CF6',
-                            cyan: '#06B6D4',
-                            amber: '#F59E0B',
-                            pink: '#EC4899',
-                            emerald: '#10B981'
-                        }
+                        cyber: { bg: '#080B11', card: '#0F1420', cardHover: '#161D2F', violet: '#8B5CF6', cyan: '#06B6D4', amber: '#F59E0B', pink: '#EC4899', emerald: '#10B981' }
                     },
                     fontFamily: {
                         sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
@@ -36,123 +26,39 @@
                         'marquee': 'marquee 25s linear infinite'
                     },
                     keyframes: {
-                        float: {
-                            '0%, 100%': { transform: 'translateY(0px)' },
-                            '50%': { transform: 'translateY(-12px)' }
-                        },
-                        pulseGlow: {
-                            '0%, 100%': { opacity: '0.3', transform: 'scale(1)' },
-                            '50%': { opacity: '0.6', transform: 'scale(1.08)' }
-                        },
-                        marquee: {
-                            '0%': { transform: 'translateX(0%)' },
-                            '100%': { transform: 'translateX(-50%)' }
-                        }
+                        float: { '0%, 100%': { transform: 'translateY(0px)' }, '50%': { transform: 'translateY(-12px)' } },
+                        pulseGlow: { '0%, 100%': { opacity: '0.3', transform: 'scale(1)' }, '50%': { opacity: '0.6', transform: 'scale(1.08)' } },
+                        marquee: { '0%': { transform: 'translateX(0%)' }, '100%': { transform: 'translateX(-50%)' } }
                     }
                 }
             }
         }
     </script>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
-    
-    <!-- Lucide Icons CDN -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
     <style>
-        /* Custom Styling & Glassmorphism Effects */
-        body {
-            background-color: #080B11;
-            color: #F3F4F6;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            overflow-x: hidden;
-        }
-
-        .font-display {
-            font-family: 'Space Grotesk', sans-serif;
-        }
-
-        /* Glassmorphism Ultra Surface */
-        .glass-surface {
-            background: rgba(15, 20, 32, 0.65);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .glass-surface-hover {
-            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-
-        .glass-surface-hover:hover {
-            border-color: rgba(139, 92, 246, 0.4);
-            transform: translateY(-6px);
-            box-shadow: 0 20px 40px -15px rgba(139, 92, 246, 0.25);
-        }
-
-        /* Gradient Glow Text */
-        .text-gradient-cyan {
-            background: linear-gradient(135deg, #38BDF8 0%, #818CF8 50%, #C084FC 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        .text-gradient-amber {
-            background: linear-gradient(135deg, #FDE047 0%, #F59E0B 50%, #EF4444 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
-        /* Animated Rotating Border Ring */
-        .neon-border-wrapper {
-            position: relative;
-            border-radius: 2.5rem;
-            padding: 3px;
-            overflow: hidden;
-        }
-
-        .neon-border-wrapper::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: conic-gradient(from 0deg, #8B5CF6, #06B6D4, #10B981, #EC4899, #8B5CF6);
-            animation: spin 10s linear infinite;
-        }
-
-        .neon-border-inner {
-            position: relative;
-            background: #0B0F19;
-            border-radius: 2.35rem;
-            overflow: hidden;
-            width: 100%;
-            height: 100%;
-        }
-
-        /* Custom Scrollbar */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #080B11;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #1F2937;
-            border-radius: 4px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #8B5CF6;
-        }
+        body { background-color: #080B11; color: #F3F4F6; font-family: 'Plus Jakarta Sans', sans-serif; overflow-x: hidden; }
+        .font-display { font-family: 'Space Grotesk', sans-serif; }
+        .glass-surface { background: rgba(15, 20, 32, 0.65); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255, 255, 255, 0.08); }
+        .glass-surface-hover { transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+        .glass-surface-hover:hover { border-color: rgba(139, 92, 246, 0.4); transform: translateY(-6px); box-shadow: 0 20px 40px -15px rgba(139, 92, 246, 0.25); }
+        .text-gradient-cyan { background: linear-gradient(135deg, #38BDF8 0%, #818CF8 50%, #C084FC 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .text-gradient-amber { background: linear-gradient(135deg, #FDE047 0%, #F59E0B 50%, #EF4444 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .neon-border-wrapper { position: relative; border-radius: 2.5rem; padding: 3px; overflow: hidden; }
+        .neon-border-wrapper::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, #8B5CF6, #06B6D4, #10B981, #EC4899, #8B5CF6); animation: spin 10s linear infinite; }
+        .neon-border-inner { position: relative; background: #0B0F19; border-radius: 2.35rem; overflow: hidden; width: 100%; height: 100%; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #080B11; }
+        ::-webkit-scrollbar-thumb { background: #1F2937; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #8B5CF6; }
     </style>
 </head>
 <body class="relative text-slate-100 selection:bg-purple-600 selection:text-white">
 
-    <!-- Ambient Background Lighting Orbs -->
     <div class="fixed top-[-10%] left-[-10%] w-[600px] h-[600px] bg-purple-600/15 rounded-full blur-[180px] pointer-events-none animate-pulse-glow -z-10"></div>
     <div class="fixed bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-cyan-500/15 rounded-full blur-[180px] pointer-events-none animate-pulse-glow -z-10" style="animation-delay: 2s;"></div>
 
@@ -160,14 +66,10 @@
     <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
             <div class="glass-surface rounded-2xl px-6 py-3.5 flex items-center justify-between border border-white/10 shadow-2xl">
-                
-                <!-- Brand Logo -->
                 <a href="#home" class="flex items-center gap-3 group">
                     <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-purple-600 via-cyan-500 to-amber-400 p-[1px] shadow-lg shadow-purple-500/20 group-hover:scale-105 transition-transform">
-                        <div class="w-full h-full bg-cyber-bg rounded-[11px] flex items-center justify-center font-extrabold text-white font-mono text-base">
-                            <img src="profile_pic.jpeg" 
-                                     alt="Malkiat Singh — Web Designer & Front End Developer" 
-                                     class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
+                        <div class="w-full h-full bg-cyber-bg rounded-[11px] flex items-center justify-center font-extrabold text-white font-mono text-base overflow-hidden">
+                            <img src="profile_pic.jpeg" alt="Malkiat Singh — Web Designer & Front End Developer" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                     <div class="flex flex-col">
@@ -176,7 +78,6 @@
                     </div>
                 </a>
 
-                <!-- Desktop Navigation Menu -->
                 <nav class="hidden md:flex items-center space-x-8">
                     <a href="#home" class="text-slate-300 hover:text-white text-xs font-mono uppercase tracking-wider transition-colors">Home</a>
                     <a href="#services" class="text-slate-300 hover:text-white text-xs font-mono uppercase tracking-wider transition-colors">Services</a>
@@ -185,7 +86,6 @@
                     <a href="#contact" class="text-slate-300 hover:text-white text-xs font-mono uppercase tracking-wider transition-colors">Contact</a>
                 </nav>
 
-                <!-- Quick Action Buttons -->
                 <div class="hidden sm:flex items-center gap-3">
                     <a href="https://wa.me/919816966383?text=Hi%20Malkiat,%20I%20would%20like%20to%20discuss%20a%20website%20project." target="_blank" class="px-4 py-2.5 rounded-xl text-xs font-bold text-slate-300 hover:text-white glass-surface hover:border-emerald-500/50 transition-all flex items-center gap-2">
                         <i data-lucide="message-square" class="w-4 h-4 text-emerald-400"></i> WhatsApp
@@ -195,15 +95,12 @@
                     </a>
                 </div>
 
-                <!-- Mobile Navigation Toggle -->
                 <button id="mobile-toggle" class="md:hidden p-2.5 rounded-xl text-slate-300 glass-surface">
                     <i data-lucide="menu" class="w-6 h-6"></i>
                 </button>
-
             </div>
         </div>
 
-        <!-- Mobile Drawer Menu -->
         <div id="mobile-drawer" class="hidden md:hidden max-w-7xl mx-auto px-4 mt-2">
             <div class="glass-surface p-5 rounded-2xl border border-white/10 space-y-3">
                 <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 font-medium hover:bg-purple-600/20">Home</a>
@@ -223,10 +120,8 @@
     <!-- Hero Section -->
     <section id="home" class="min-h-screen pt-36 pb-20 px-4 sm:px-6 lg:px-8 flex items-center relative">
         <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
-            <!-- Hero Content Left -->
+
             <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                
                 <div class="inline-flex items-center gap-3 px-4 py-2 rounded-full glass-surface border border-purple-500/30 text-xs font-mono text-purple-300">
                     <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
                     <span>Available for Freelance & Custom Projects</span>
@@ -236,7 +131,6 @@
                     Designing <span class="text-gradient-cyan">High-Impact</span> Digital Solutions.
                 </h1>
 
-                <!-- Auto Typing Title -->
                 <div class="text-lg sm:text-2xl font-mono text-amber-400 font-bold h-8 flex items-center justify-center lg:justify-start">
                     <span id="typed-text"></span><span class="animate-pulse">|</span>
                 </div>
@@ -245,18 +139,15 @@
                     Hello, I'm <strong class="text-white font-semibold">Malkiat Singh</strong>. I craft ultra-modern, pixel-perfect, highly responsive websites and user interfaces designed to convert visitors into loyal clients.
                 </p>
 
-                <!-- CTA Action Buttons -->
                 <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
                     <a href="#portfolio" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-purple-600 via-indigo-600 to-cyan-500 hover:from-purple-500 hover:to-cyan-400 text-white font-bold text-sm shadow-xl shadow-purple-600/30 hover:scale-[1.02] transition-all flex items-center justify-center gap-2">
                         Explore Works <i data-lucide="arrow-right" class="w-4 h-4"></i>
                     </a>
-
                     <a href="https://wa.me/919816966383?text=Hi%20Malkiat,%20let's%20build%20a%20website" target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-xl glass-surface text-white font-semibold text-sm hover:border-emerald-500/50 hover:bg-emerald-950/20 transition-all flex items-center justify-center gap-2">
                         <i data-lucide="message-circle" class="w-5 h-5 text-emerald-400"></i> WhatsApp Chat
                     </a>
                 </div>
 
-                <!-- Direct Contact Details Pill -->
                 <div class="pt-6 border-t border-slate-800/80 flex flex-wrap justify-center lg:justify-start gap-6 text-xs text-slate-400 font-mono">
                     <a href="mailto:Malkiatsingh118@gmail.com" class="hover:text-purple-400 flex items-center gap-2 transition-colors">
                         <i data-lucide="mail" class="w-4 h-4 text-purple-400"></i> Malkiatsingh118@gmail.com
@@ -265,23 +156,15 @@
                         <i data-lucide="phone" class="w-4 h-4 text-cyan-400"></i> +91 9816966383
                     </a>
                 </div>
-
             </div>
 
-            <!-- Hero Image Showcase Right -->
             <div class="lg:col-span-5 flex justify-center">
                 <div class="relative w-full max-w-sm sm:max-w-md">
-                    
                     <div class="neon-border-wrapper shadow-2xl">
                         <div class="neon-border-inner p-3">
                             <div class="relative h-[420px] sm:h-[480px] rounded-2xl overflow-hidden bg-cyber-bg">
-                                <img src="profile_pic.jpeg" 
-                                     alt="Malkiat Singh — Web Designer & Front End Developer" 
-                                     class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
-                                
+                                <img src="profile_pic.jpeg" alt="Malkiat Singh — Web Designer & Front End Developer" class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-700">
                                 <div class="absolute inset-0 bg-gradient-to-t from-cyber-bg via-transparent to-transparent"></div>
-
-                                <!-- Overlay Name Card -->
                                 <div class="absolute bottom-4 left-4 right-4 glass-surface p-4 rounded-xl border border-white/10 flex items-center justify-between">
                                     <div class="flex items-center gap-3">
                                         <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
@@ -298,7 +181,6 @@
                         </div>
                     </div>
 
-                    <!-- Floating Badge Asset 1 -->
                     <div class="absolute -bottom-6 -left-6 glass-surface p-4 rounded-2xl border border-purple-500/30 hidden sm:flex items-center gap-3 shadow-2xl animate-float-slow">
                         <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center">
                             <i data-lucide="code-2" class="w-5 h-5"></i>
@@ -308,7 +190,6 @@
                             <div class="text-[10px] text-slate-400 font-mono">HTML5 • CSS3 • JS • React</div>
                         </div>
                     </div>
-
                 </div>
             </div>
 
@@ -325,8 +206,6 @@
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-pink-400"></i> Figma Prototyping</span>
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-cyan-400"></i> Responsive Layout Systems</span>
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-400"></i> PageSpeed & SEO Optimization</span>
-
-            <!-- Repeat for Seamless Loop -->
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-cyan-400"></i> HTML5 & Semantic Web</span>
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-purple-400"></i> Tailwind CSS & UI Design</span>
             <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-amber-400"></i> JavaScript ES6+ & DOM</span>
@@ -340,7 +219,6 @@
     <!-- Services Section -->
     <section id="services" class="py-24 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
-            
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest block mb-2">// Expert Offerings</span>
                 <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">Services <span class="text-gradient-cyan">& Capabilities</span></h2>
@@ -348,61 +226,36 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Service 1 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
-                        <i data-lucide="layout" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold"><i data-lucide="layout" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">Modern Web Design</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Designing clean, conversion-focused user interfaces with dark mode aesthetics, glassmorphic cards, and intuitive navigation structures.</p>
                 </div>
-
-                <!-- Service 2 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold">
-                        <i data-lucide="code" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center font-bold"><i data-lucide="code" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">Front-End Development</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Building clean, scalable code bases in HTML5, Tailwind CSS, JavaScript ES6+, and React for blazing fast webpage response times.</p>
                 </div>
-
-                <!-- Service 3 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold">
-                        <i data-lucide="smartphone" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold"><i data-lucide="smartphone" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">Fully Responsive Engineering</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Ensuring your web apps render seamlessly across all mobile devices, tablets, laptops, and ultra-wide desktop monitors without horizontal scroll breaks.</p>
                 </div>
-
-                <!-- Service 4 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold">
-                        <i data-lucide="zap" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold"><i data-lucide="zap" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">Speed & SEO Optimization</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Optimizing code scripts, minifying CSS assets, and setting up meta structures to boost Google PageSpeed scores and organic search visibility.</p>
                 </div>
-
-                <!-- Service 5 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold">
-                        <i data-lucide="figma" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-pink-500/20 text-pink-400 flex items-center justify-center font-bold"><i data-lucide="figma" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">Figma to Live Website</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Translating complex Figma prototypes into interactive, pixel-perfect frontend websites with smooth CSS animations.</p>
                 </div>
-
-                <!-- Service 6 -->
                 <div class="glass-surface p-8 rounded-3xl glass-surface-hover space-y-4">
-                    <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold">
-                        <i data-lucide="shopping-cart" class="w-7 h-7"></i>
-                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold"><i data-lucide="shopping-cart" class="w-7 h-7"></i></div>
                     <h3 class="text-xl font-bold text-white font-display">E-Commerce & Landing Pages</h3>
                     <p class="text-slate-400 text-xs leading-relaxed">Creating storefront interfaces, WhatsApp order systems, product catalogs, and high-converting marketing landing pages.</p>
                 </div>
-
             </div>
         </div>
     </section>
@@ -410,113 +263,20 @@
     <!-- Portfolio Projects Showcase -->
     <section id="portfolio" class="py-24 px-4 sm:px-6 lg:px-8 bg-cyber-card/40 border-y border-slate-800">
         <div class="max-w-7xl mx-auto">
-            
             <div class="text-center max-w-3xl mx-auto mb-12">
                 <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest block mb-2">// Selected Works</span>
                 <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">Project <span class="text-gradient-cyan">Showcase</span></h2>
                 <div class="w-16 h-1 bg-gradient-to-r from-purple-500 to-cyan-400 mx-auto mt-4 rounded-full"></div>
             </div>
 
-            <!-- Filter Buttons -->
-            <div class="flex justify-center gap-3 mb-12 flex-wrap" id="project-filters">
-                <button onclick="filterProjects('all')" class="proj-filter-btn active px-5 py-2.5 rounded-xl text-xs font-mono font-bold bg-purple-600 text-white shadow-lg shadow-purple-600/30 transition-all" data-filter="all">ALL PROJECTS</button>
-                <button onclick="filterProjects('webapp')" class="proj-filter-btn px-5 py-2.5 rounded-xl text-xs font-mono font-bold glass-surface text-slate-300 hover:text-white transition-all" data-filter="webapp">WEB APPS</button>
-                <button onclick="filterProjects('ecommerce')" class="proj-filter-btn px-5 py-2.5 rounded-xl text-xs font-mono font-bold glass-surface text-slate-300 hover:text-white transition-all" data-filter="ecommerce">E-COMMERCE</button>
-                <button onclick="filterProjects('uiux')" class="proj-filter-btn px-5 py-2.5 rounded-xl text-xs font-mono font-bold glass-surface text-slate-300 hover:text-white transition-all" data-filter="uiux">UI/UX LANDINGS</button>
-            </div>
-
-            <!-- Projects Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Project Card 1 -->
-                <div class="proj-card glass-surface rounded-3xl overflow-hidden glass-surface-hover flex flex-col group" data-cat="webapp">
-                    <div class="relative h-56 overflow-hidden bg-cyber-bg">
-                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" 
-                             alt="Luxury Dark Portfolio Web App" 
-                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cyber-bg via-transparent to-transparent opacity-80"></div>
-                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-purple-600 text-white font-mono text-[10px] font-bold">WEB APP</span>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <h3 class="text-xl font-bold text-white group-hover:text-purple-400 transition-colors font-display">Apex Agency Digital Hub</h3>
-                            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Dark glassmorphism web platform featuring real-time client booking, reactive hero headers, and animated service cards.</p>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">HTML5</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">Tailwind CSS</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">JS ES6</span>
-                        </div>
-                        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-                            <button onclick="openModal('Apex Agency Digital Hub', 'Dark glassmorphism web platform built for creative agency featuring interactive service calculators and inquiry modals.', 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80')" class="text-xs font-bold text-purple-400 hover:text-purple-300 flex items-center gap-1">
-                                Quick Preview <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 2 -->
-                <div class="proj-card glass-surface rounded-3xl overflow-hidden glass-surface-hover flex flex-col group" data-cat="ecommerce">
-                    <div class="relative h-56 overflow-hidden bg-cyber-bg">
-                        <img src="https://images.unsplash.com/photo-1556742049-0a67d57a4b71?auto=format&fit=crop&w=800&q=80" 
-                             alt="Luxury E-Commerce Website" 
-                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cyber-bg via-transparent to-transparent opacity-80"></div>
-                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-cyan-500 text-black font-mono text-[10px] font-bold">E-COMMERCE</span>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors font-display">Velvet Fashion Storefront</h3>
-                            <p class="text-slate-400 text-xs mt-2 leading-relaxed">High-converting online store frontend with dynamic product catalog filters, slide-out cart drawer, and WhatsApp checkout integration.</p>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">React</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">Tailwind</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">WhatsApp API</span>
-                        </div>
-                        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-                            <button onclick="openModal('Velvet Fashion Storefront', 'High-converting online store frontend with dynamic product catalog filters, slide-out cart drawer, and WhatsApp checkout integration.', 'https://images.unsplash.com/photo-1556742049-0a67d57a4b71?auto=format&fit=crop&w=800&q=80')" class="text-xs font-bold text-cyan-400 hover:text-cyan-300 flex items-center gap-1">
-                                Quick Preview <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project Card 3 -->
-                <div class="proj-card glass-surface rounded-3xl overflow-hidden glass-surface-hover flex flex-col group" data-cat="uiux">
-                    <div class="relative h-56 overflow-hidden bg-cyber-bg">
-                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" 
-                             alt="SaaS Analytics Web App" 
-                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                        <div class="absolute inset-0 bg-gradient-to-t from-cyber-bg via-transparent to-transparent opacity-80"></div>
-                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full bg-pink-500 text-white font-mono text-[10px] font-bold">UI/UX LANDING</span>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
-                        <div>
-                            <h3 class="text-xl font-bold text-white group-hover:text-pink-400 transition-colors font-display">CyberPulse SaaS Dashboard</h3>
-                            <p class="text-slate-400 text-xs mt-2 leading-relaxed">Interactive admin web dashboard interface featuring charts, data tables, dark theme toggles, and metric cards.</p>
-                        </div>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">Figma</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">CSS Grid</span>
-                            <span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">JS Charts</span>
-                        </div>
-                        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
-                            <button onclick="openModal('CyberPulse SaaS Dashboard', 'Interactive admin web dashboard interface featuring charts, data tables, dark theme toggles, and metric cards.', 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80')" class="text-xs font-bold text-pink-400 hover:text-pink-300 flex items-center gap-1">
-                                Quick Preview <i data-lucide="eye" class="w-3.5 h-3.5"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+            <div class="flex justify-center gap-3 mb-12 flex-wrap" id="project-filters"></div>
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
         </div>
     </section>
 
-    <!-- Skills & Experience Matrix Section -->
+    <!-- Skills Section -->
     <section id="skills" class="py-24 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto">
-            
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest block mb-2">// Technical Expertise</span>
                 <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">Skills & <span class="text-gradient-cyan">Proficiency</span></h2>
@@ -524,77 +284,34 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                
-                <!-- Skill Progress Bars -->
                 <div class="space-y-6">
-                    
-                    <!-- HTML5 -->
                     <div class="glass-surface p-5 rounded-2xl space-y-3">
-                        <div class="flex justify-between items-center text-xs font-mono">
-                            <span class="text-white font-bold">HTML5 & Semantic Structure</span>
-                            <span class="text-cyan-400 font-bold">95%</span>
-                        </div>
-                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
-                            <div class="bg-gradient-to-r from-cyan-500 to-purple-500 h-full rounded-full" style="width: 95%"></div>
-                        </div>
+                        <div class="flex justify-between items-center text-xs font-mono"><span class="text-white font-bold">HTML5 & Semantic Structure</span><span class="text-cyan-400 font-bold">95%</span></div>
+                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden"><div class="bg-gradient-to-r from-cyan-500 to-purple-500 h-full rounded-full" style="width: 95%"></div></div>
                     </div>
-
-                    <!-- Tailwind -->
                     <div class="glass-surface p-5 rounded-2xl space-y-3">
-                        <div class="flex justify-between items-center text-xs font-mono">
-                            <span class="text-white font-bold">Tailwind CSS & Responsive Layouts</span>
-                            <span class="text-purple-400 font-bold">92%</span>
-                        </div>
-                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
-                            <div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full" style="width: 92%"></div>
-                        </div>
+                        <div class="flex justify-between items-center text-xs font-mono"><span class="text-white font-bold">Tailwind CSS & Responsive Layouts</span><span class="text-purple-400 font-bold">92%</span></div>
+                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden"><div class="bg-gradient-to-r from-purple-500 to-indigo-500 h-full rounded-full" style="width: 92%"></div></div>
                     </div>
-
-                    <!-- JavaScript -->
                     <div class="glass-surface p-5 rounded-2xl space-y-3">
-                        <div class="flex justify-between items-center text-xs font-mono">
-                            <span class="text-white font-bold">JavaScript (ES6+) & DOM Manipulation</span>
-                            <span class="text-amber-400 font-bold">88%</span>
-                        </div>
-                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
-                            <div class="bg-gradient-to-r from-amber-500 to-orange-500 h-full rounded-full" style="width: 88%"></div>
-                        </div>
+                        <div class="flex justify-between items-center text-xs font-mono"><span class="text-white font-bold">JavaScript (ES6+) & DOM Manipulation</span><span class="text-amber-400 font-bold">88%</span></div>
+                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden"><div class="bg-gradient-to-r from-amber-500 to-orange-500 h-full rounded-full" style="width: 88%"></div></div>
                     </div>
-
-                    <!-- React -->
                     <div class="glass-surface p-5 rounded-2xl space-y-3">
-                        <div class="flex justify-between items-center text-xs font-mono">
-                            <span class="text-white font-bold">React.js Components</span>
-                            <span class="text-emerald-400 font-bold">82%</span>
-                        </div>
-                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden">
-                            <div class="bg-gradient-to-r from-emerald-500 to-teal-400 h-full rounded-full" style="width: 82%"></div>
-                        </div>
+                        <div class="flex justify-between items-center text-xs font-mono"><span class="text-white font-bold">React.js Components</span><span class="text-emerald-400 font-bold">82%</span></div>
+                        <div class="w-full bg-slate-800 h-2.5 rounded-full overflow-hidden"><div class="bg-gradient-to-r from-emerald-500 to-teal-400 h-full rounded-full" style="width: 82%"></div></div>
                     </div>
-
-                    <!-- Figma -->
                     <div class="glass-surface p-5 rounded-2xl space-y-3">
-                        <div class="flex justify-between items-center text-xs font-mono">
-                            <span class="text-white font-bold">Figma UI/UX Design & Prototyping</span>
-                            <span class="text-pink-400 font-bold">90%</span>
-                        </div>
-                        <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
-                            <div class="bg-gradient-to-r from-pink-500 to-rose-400 h-full rounded-full" style="width: 90%"></div>
-                        </div>
+                        <div class="flex justify-between items-center text-xs font-mono"><span class="text-white font-bold">Figma UI/UX Design & Prototyping</span><span class="text-pink-400 font-bold">90%</span></div>
+                        <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div class="bg-gradient-to-r from-pink-500 to-rose-400 h-full rounded-full" style="width: 90%"></div></div>
                     </div>
-
                 </div>
 
-                <!-- Info Side Box -->
                 <div class="glass-surface p-8 sm:p-10 rounded-3xl space-y-6">
-                    <h3 class="text-2xl sm:text-3xl font-display font-bold text-white">
-                        Why Work With <span class="text-gradient-cyan">Malkiat Singh?</span>
-                    </h3>
-
+                    <h3 class="text-2xl sm:text-3xl font-display font-bold text-white">Why Work With <span class="text-gradient-cyan">Malkiat Singh?</span></h3>
                     <p class="text-slate-300 text-sm leading-relaxed font-light">
                         With years of hands-on web development expertise, I don't just write code — I build high-performing digital assets that elevate your brand's presence, load instantly, and turn website traffic into business enquiries.
                     </p>
-
                     <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-800">
                         <div class="p-4 rounded-2xl bg-cyber-bg/80 border border-slate-800">
                             <span class="text-2xl font-extrabold text-white font-display">100%</span>
@@ -605,20 +322,17 @@
                             <span class="text-[11px] text-slate-400 block mt-1 font-mono">Page Load Optimization</span>
                         </div>
                     </div>
-
                     <a href="https://wa.me/919816966383?text=Hi%20Malkiat,%20I'm%20interested%20in%20working%20with%20you" target="_blank" class="w-full py-4 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-purple-600/30 flex items-center justify-center gap-2">
                         <i data-lucide="message-square" class="w-4 h-4"></i> Start a Conversation
                     </a>
                 </div>
-
             </div>
         </div>
     </section>
 
-    <!-- Direct Contact & Hire Section -->
+    <!-- Contact Section -->
     <section id="contact" class="py-24 px-4 sm:px-6 lg:px-8 bg-cyber-card/50 border-t border-slate-800">
         <div class="max-w-7xl mx-auto">
-            
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest block mb-2">// Direct Inquiry</span>
                 <h2 class="text-3xl sm:text-5xl font-display font-extrabold text-white">Let's Build Something <span class="text-gradient-cyan">Great</span></h2>
@@ -626,15 +340,10 @@
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                
-                <!-- Contact Action Cards -->
                 <div class="lg:col-span-5 space-y-6">
-                    
                     <a href="https://wa.me/919816966383?text=Hi%20Malkiat,%20I%20want%20to%20build%20a%20website" target="_blank" class="glass-surface p-6 rounded-2xl glass-surface-hover flex items-center justify-between group block">
                         <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
-                                <i data-lucide="message-circle" class="w-6 h-6"></i>
-                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0"><i data-lucide="message-circle" class="w-6 h-6"></i></div>
                             <div>
                                 <h4 class="text-white font-bold text-base group-hover:text-emerald-400 transition-colors font-display">WhatsApp Chat</h4>
                                 <p class="text-slate-400 text-xs font-mono">+91 9816966383</p>
@@ -642,12 +351,9 @@
                         </div>
                         <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-500 group-hover:text-emerald-400 transition-colors"></i>
                     </a>
-
                     <a href="tel:+919816966383" class="glass-surface p-6 rounded-2xl glass-surface-hover flex items-center justify-between group block">
                         <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center shrink-0">
-                                <i data-lucide="phone-call" class="w-6 h-6"></i>
-                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center shrink-0"><i data-lucide="phone-call" class="w-6 h-6"></i></div>
                             <div>
                                 <h4 class="text-white font-bold text-base group-hover:text-purple-400 transition-colors font-display">Phone Call</h4>
                                 <p class="text-slate-400 text-xs font-mono">+91 9816966383</p>
@@ -655,12 +361,9 @@
                         </div>
                         <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-500 group-hover:text-purple-400 transition-colors"></i>
                     </a>
-
                     <a href="mailto:Malkiatsingh118@gmail.com" class="glass-surface p-6 rounded-2xl glass-surface-hover flex items-center justify-between group block">
                         <div class="flex items-center gap-4 truncate mr-2">
-                            <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center shrink-0">
-                                <i data-lucide="mail" class="w-6 h-6"></i>
-                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center shrink-0"><i data-lucide="mail" class="w-6 h-6"></i></div>
                             <div class="truncate">
                                 <h4 class="text-white font-bold text-base group-hover:text-cyan-400 transition-colors font-display">Direct Email</h4>
                                 <p class="text-slate-400 text-xs font-mono truncate">Malkiatsingh118@gmail.com</p>
@@ -668,15 +371,11 @@
                         </div>
                         <i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-500 group-hover:text-cyan-400 transition-colors shrink-0"></i>
                     </a>
-
                 </div>
 
-                <!-- Contact Form -->
                 <div class="lg:col-span-7">
                     <form id="contact-form" onsubmit="handleContactSubmit(event)" class="glass-surface p-8 sm:p-10 rounded-3xl space-y-6">
-                        
                         <div id="form-alert" class="hidden p-4 rounded-xl text-xs font-semibold"></div>
-
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                             <div>
                                 <label class="block text-slate-300 text-xs font-mono mb-2">YOUR NAME *</label>
@@ -687,7 +386,6 @@
                                 <input type="email" id="cemail" required placeholder="john@company.com" class="w-full px-4 py-3.5 rounded-xl bg-cyber-bg border border-slate-800 text-white focus:outline-none focus:border-purple-500 text-sm">
                             </div>
                         </div>
-
                         <div>
                             <label class="block text-slate-300 text-xs font-mono mb-2">PROJECT TYPE</label>
                             <select id="cservice" class="w-full px-4 py-3.5 rounded-xl bg-cyber-bg border border-slate-800 text-white focus:outline-none focus:border-purple-500 text-sm">
@@ -697,175 +395,168 @@
                                 <option value="Figma to Code">Figma to HTML/Tailwind</option>
                             </select>
                         </div>
-
                         <div>
                             <label class="block text-slate-300 text-xs font-mono mb-2">MESSAGE *</label>
                             <textarea id="cmsg" rows="4" required placeholder="Briefly explain your project requirement..." class="w-full px-4 py-3.5 rounded-xl bg-cyber-bg border border-slate-800 text-white focus:outline-none focus:border-purple-500 text-sm resize-none"></textarea>
                         </div>
-
                         <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-purple-600 to-cyan-500 hover:from-purple-500 hover:to-cyan-400 text-white font-bold text-sm shadow-xl shadow-purple-600/30 transition-all flex items-center justify-center gap-2">
                             <span>Submit Message</span> <i data-lucide="send" class="w-4 h-4"></i>
                         </button>
                     </form>
                 </div>
-
             </div>
         </div>
     </section>
 
     <!-- Modal Dialog Preview -->
     <div id="project-modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4">
-        <div class="glass-surface max-w-2xl w-full p-6 sm:p-8 rounded-3xl border border-white/20 space-y-6 relative animate-float-slow">
-            <button onclick="closeModal()" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-white glass-surface">
+        <div class="glass-surface max-w-2xl w-full p-6 sm:p-8 rounded-3xl border border-white/20 space-y-6 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 p-2 rounded-xl text-slate-400 hover:text-white glass-surface z-10">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
-            <div id="modal-content" class="space-y-4">
-                <!-- Content inserted via JS -->
-            </div>
+            <div id="modal-content" class="space-y-4"></div>
         </div>
     </div>
 
     <!-- Footer -->
     <footer class="py-10 bg-cyber-bg border-t border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-            
             <div class="flex items-center gap-3">
-                <div class="w-8 h-8 rounded-lg bg-purple-600 flex items-center justify-center font-bold text-white text-xs font-mono">
-                    MS.
-                </div>
+                <div class="w-8 h-8 rounded-lg bg-purple-600 flex items-center justify-center font-bold text-white text-xs font-mono">MS.</div>
                 <span class="text-white font-bold text-sm">Malkiat Singh <span class="text-slate-500 font-normal">| Web Designer & Dev</span></span>
             </div>
-
-            <p class="text-slate-500 text-xs font-mono">
-                &copy; <span id="year"></span> Malkiat Singh. All Rights Reserved.
-            </p>
-
+            <p class="text-slate-500 text-xs font-mono">&copy; <span id="year"></span> Malkiat Singh. All Rights Reserved.</p>
             <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="p-2.5 rounded-xl glass-surface hover:border-purple-500/50 text-slate-300 hover:text-white transition-all">
                 <i data-lucide="arrow-up" class="w-5 h-5"></i>
             </button>
-
         </div>
     </footer>
 
     <script>
-        // Lucide Icons Activation
         lucide.createIcons();
-
-        // Dynamic Year
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // Mobile Menu Drawer Toggle
+        // Mobile menu
         const mobileToggle = document.getElementById('mobile-toggle');
         const mobileDrawer = document.getElementById('mobile-drawer');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
+        mobileToggle.addEventListener('click', () => mobileDrawer.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(l => l.addEventListener('click', () => mobileDrawer.classList.add('hidden')));
 
-        mobileToggle.addEventListener('click', () => {
-            mobileDrawer.classList.toggle('hidden');
-        });
-
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileDrawer.classList.add('hidden');
-            });
-        });
-
-        // Dynamic Typing Subtitle Effect
-        const titles = [
-            "Web Designer Specialist",
-            "Front-End Developer",
-            "Tailwind CSS & JS Developer",
-            "Responsive Web Engineer"
-        ];
+        // Typing effect
+        const titles = ["Web Designer Specialist", "Front-End Developer", "Tailwind CSS & JS Developer", "Responsive Web Engineer"];
         let tIndex = 0, charIndex = 0, isDeleting = false;
         const typedText = document.getElementById('typed-text');
-
         function loopTyping() {
-            const currentTitle = titles[tIndex];
-            if (isDeleting) {
-                typedText.textContent = currentTitle.substring(0, charIndex - 1);
-                charIndex--;
-            } else {
-                typedText.textContent = currentTitle.substring(0, charIndex + 1);
-                charIndex++;
-            }
-
+            const cur = titles[tIndex];
+            if (isDeleting) { typedText.textContent = cur.substring(0, charIndex - 1); charIndex--; }
+            else { typedText.textContent = cur.substring(0, charIndex + 1); charIndex++; }
             let delay = isDeleting ? 40 : 80;
-
-            if (!isDeleting && charIndex === currentTitle.length) {
-                delay = 2200;
-                isDeleting = true;
-            } else if (isDeleting && charIndex === 0) {
-                isDeleting = false;
-                tIndex = (tIndex + 1) % titles.length;
-                delay = 400;
-            }
-
+            if (!isDeleting && charIndex === cur.length) { delay = 2200; isDeleting = true; }
+            else if (isDeleting && charIndex === 0) { isDeleting = false; tIndex = (tIndex + 1) % titles.length; delay = 400; }
             setTimeout(loopTyping, delay);
         }
         loopTyping();
 
-        // Project Filter Tab
-        function filterProjects(cat) {
-            const btns = document.querySelectorAll('.proj-filter-btn');
-            const cards = document.querySelectorAll('.proj-card');
+        // ================= PROJECTS =================
+        // Naya project add karna ho to yahan ek line add karo. cat: webapp | ecommerce | uiux | marketing
+        const projects = [
+            { title: "Noon Shop", cat: "ecommerce", url: "https://www.noonshop.com/", desc: "Large-scale e-commerce storefront with product catalog, category browsing and a smooth shopping experience.", tags: ["E-Commerce", "Responsive", "UI"] },
+            { title: "Michelle Gielan", cat: "uiux", url: "https://michellegielan.com/", desc: "Personal brand website for a speaker and author with clean layout, bold typography and clear calls to action.", tags: ["Personal Brand", "HTML5", "CSS3"] },
+            { title: "Tips and Toes", cat: "ecommerce", url: "https://www.tipsandtoes.com/en/", desc: "Online store for nail and beauty products with an attractive product showcase and easy navigation.", tags: ["E-Commerce", "Beauty", "Responsive"] },
+            { title: "QuitGo", cat: "webapp", url: "https://quitgo.com/", desc: "Modern web platform with a focused user journey, clear sections and a conversion-friendly layout.", tags: ["Web App", "UI/UX", "JS"] },
+            { title: "Property in a Box", cat: "webapp", url: "https://propertyinabox.com.au/", desc: "Real-estate and property website with structured service sections and lead-focused pages.", tags: ["Real Estate", "Responsive", "SEO"] },
+            { title: "Dominant Local", cat: "marketing", url: "https://dominantlocal.com/", desc: "Local marketing agency website built to present services clearly and generate business enquiries.", tags: ["Agency", "Lead Gen", "SEO"] },
+            { title: "Henderson Course (Dr. Sha)", cat: "webapp", url: "https://henderson.drsha.com/course", desc: "Online course page with clear program structure, lesson information and enrollment flow.", tags: ["Course Platform", "UI", "Responsive"] },
+            { title: "Dr. Sha Experience", cat: "uiux", url: "https://experience.drsha.com/", desc: "Experience landing page with an immersive design focused on engagement and registrations.", tags: ["Landing Page", "UI/UX", "CSS"] },
+            { title: "Rise The Movement", cat: "uiux", url: "https://risethemovement.com/", desc: "Movement and community website with a strong message, bold sections and an inspiring layout.", tags: ["Community", "Landing", "Responsive"] },
+            { title: "You're Not Losing Control", cat: "uiux", url: "https://sites.leadconnectorhq.com/preview/JSOHL7ihxm9FsntQSNNY?notrack=true", desc: "High-converting funnel landing page built for lead capture with a persuasive, story-driven layout.", tags: ["Funnel", "Landing Page", "Conversion"] }
+        ];
 
-            btns.forEach(btn => {
-                if (btn.getAttribute('data-filter') === cat) {
-                    btn.className = "proj-filter-btn active px-5 py-2.5 rounded-xl text-xs font-mono font-bold bg-purple-600 text-white shadow-lg shadow-purple-600/30 transition-all";
-                } else {
-                    btn.className = "proj-filter-btn px-5 py-2.5 rounded-xl text-xs font-mono font-bold glass-surface text-slate-300 hover:text-white transition-all";
-                }
-            });
+        const styles = {
+            webapp:    { label: "WEB APP",       badge: "bg-purple-600 text-white", hover: "group-hover:text-purple-400", link: "text-purple-400 hover:text-purple-300" },
+            ecommerce: { label: "E-COMMERCE",    badge: "bg-cyan-500 text-black",   hover: "group-hover:text-cyan-400",   link: "text-cyan-400 hover:text-cyan-300" },
+            uiux:      { label: "UI/UX LANDING", badge: "bg-pink-500 text-white",   hover: "group-hover:text-pink-400",   link: "text-pink-400 hover:text-pink-300" },
+            marketing: { label: "MARKETING",     badge: "bg-amber-500 text-black",  hover: "group-hover:text-amber-400",  link: "text-amber-400 hover:text-amber-300" }
+        };
+        const filters = [["all", "ALL PROJECTS"], ["webapp", "WEB APPS"], ["ecommerce", "E-COMMERCE"], ["uiux", "UI/UX LANDINGS"], ["marketing", "MARKETING"]];
 
-            cards.forEach(card => {
-                if (cat === 'all' || card.getAttribute('data-cat') === cat) {
-                    card.style.display = 'flex';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
+        // Screenshots: pehle thum.io, fail ho to WordPress mshots, phir gradient fallback
+        const img1 = u => "https://image.thum.io/get/width/800/crop/560/noanimate/" + u;
+        const img2 = u => "https://s.wordpress.com/mshots/v1/" + encodeURIComponent(u) + "?w=800&h=560";
+        function imgFail(el, i) {
+            if (!el.dataset.tried) { el.dataset.tried = "1"; el.src = img2(projects[i].url); }
+            else { el.style.display = "none"; }
         }
 
-        // Modal Logic
-        function openModal(title, desc, img) {
-            const modal = document.getElementById('project-modal');
-            const content = document.getElementById('modal-content');
+        function renderFilters(active) {
+            document.getElementById('project-filters').innerHTML = filters.map(([k, l]) =>
+                `<button onclick="filterProjects('${k}')" class="px-5 py-2.5 rounded-xl text-xs font-mono font-bold transition-all ${k === active ? 'bg-purple-600 text-white shadow-lg shadow-purple-600/30' : 'glass-surface text-slate-300 hover:text-white'}">${l}</button>`
+            ).join('');
+        }
 
-            content.innerHTML = `
-                <img src="${img}" class="w-full h-48 sm:h-64 object-cover rounded-2xl border border-white/10" alt="${title}">
-                <h3 class="text-2xl font-bold text-white font-display">${title}</h3>
-                <p class="text-slate-300 text-xs leading-relaxed">${desc}</p>
-                <div class="pt-4 flex gap-3">
-                    <a href="https://wa.me/919816966383?text=Hi%20Malkiat,%20I'm%20interested%20in%20a%20project%20like%20${encodeURIComponent(title)}" target="_blank" class="px-5 py-2.5 rounded-xl bg-purple-600 text-white font-bold text-xs flex items-center gap-2">
-                        Request Similar Site <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                    </a>
-                </div>
-            `;
+        function renderProjects(cat) {
+            const list = projects.map((p, i) => ({ ...p, i })).filter(p => cat === 'all' || p.cat === cat);
+            document.getElementById('projects-grid').innerHTML = list.map(p => {
+                const s = styles[p.cat];
+                return `
+                <div class="glass-surface rounded-3xl overflow-hidden glass-surface-hover flex flex-col group">
+                    <div class="relative h-56 overflow-hidden bg-gradient-to-br from-purple-900/40 to-cyan-900/30 flex items-center justify-center">
+                        <span class="absolute text-slate-500 font-display font-bold text-lg px-4 text-center">${p.title}</span>
+                        <img src="${img1(p.url)}" alt="${p.title}" loading="lazy" onerror="imgFail(this, ${p.i})" class="relative w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-cyber-bg via-transparent to-transparent opacity-80 pointer-events-none"></div>
+                        <span class="absolute top-4 right-4 px-3 py-1 rounded-full ${s.badge} font-mono text-[10px] font-bold">${s.label}</span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-white ${s.hover} transition-colors font-display">${p.title}</h3>
+                            <p class="text-slate-400 text-xs mt-2 leading-relaxed">${p.desc}</p>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            ${p.tags.map(t => `<span class="px-2.5 py-1 rounded-md bg-slate-800 text-slate-300 text-[11px] font-mono">${t}</span>`).join('')}
+                        </div>
+                        <div class="pt-4 border-t border-slate-800 flex items-center justify-between">
+                            <button onclick="openModal(${p.i})" class="text-xs font-bold ${s.link} flex items-center gap-1">Quick Preview <i data-lucide="eye" class="w-3.5 h-3.5"></i></button>
+                            <a href="${p.url}" target="_blank" rel="noopener" class="text-xs font-bold ${s.link} flex items-center gap-1">Live Site <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></a>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
             lucide.createIcons();
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
+        }
+
+        function filterProjects(cat) { renderFilters(cat); renderProjects(cat); }
+
+        function openModal(i) {
+            const p = projects[i];
+            document.getElementById('modal-content').innerHTML = `
+                <img src="${img1(p.url)}" onerror="imgFail(this, ${i})" class="w-full h-48 sm:h-64 object-cover object-top rounded-2xl border border-white/10" alt="${p.title}">
+                <h3 class="text-2xl font-bold text-white font-display">${p.title}</h3>
+                <p class="text-slate-300 text-xs leading-relaxed">${p.desc}</p>
+                <div class="pt-4 flex flex-wrap gap-3">
+                    <a href="${p.url}" target="_blank" rel="noopener" class="px-5 py-2.5 rounded-xl bg-purple-600 text-white font-bold text-xs flex items-center gap-2">Visit Live Site <i data-lucide="external-link" class="w-4 h-4"></i></a>
+                    <a href="https://wa.me/919816966383?text=${encodeURIComponent("Hi Malkiat, I'm interested in a project like " + p.title)}" target="_blank" class="px-5 py-2.5 rounded-xl glass-surface text-white font-bold text-xs flex items-center gap-2">Request Similar Site <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                </div>`;
+            lucide.createIcons();
+            const m = document.getElementById('project-modal');
+            m.classList.remove('hidden'); m.classList.add('flex');
         }
 
         function closeModal() {
-            const modal = document.getElementById('project-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
+            const m = document.getElementById('project-modal');
+            m.classList.add('hidden'); m.classList.remove('flex');
         }
 
-        // Contact Form Submission
+        filterProjects('all');
+
+        // Contact form
         function handleContactSubmit(e) {
             e.preventDefault();
             const alertBox = document.getElementById('form-alert');
             const name = document.getElementById('cname').value;
-
             alertBox.className = "p-4 rounded-xl text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 block";
             alertBox.innerHTML = `✅ Thank you ${name}! Your enquiry has been recorded. Malkiat Singh will respond to your email shortly.`;
-
             document.getElementById('contact-form').reset();
-
-            setTimeout(() => {
-                alertBox.className = "hidden";
-            }, 6000);
+            setTimeout(() => { alertBox.className = "hidden"; }, 6000);
         }
     </script>
 </body>
