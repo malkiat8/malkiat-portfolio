@@ -1,0 +1,24 @@
+{
+  "name": "malkiat-portfolio",
+  "version": "1.0.0",
+  "description": "Malkiat Singh's Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malkiat8/malkiat-portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/malkiat8/malkiat-portfolio/issues"
+  },
+  "homepage": "https://github.com/malkiat8/malkiat-portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
