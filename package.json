@@ -1,0 +1,23 @@
+{
+  "name": "malkiat-portfolio",
+  "version": "1.0.0",
+  "description": "Malkiat Singh's portfolio website with Vercel Web Analytics",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/malkiat8/malkiat-portfolio.git"
+  },
+  "keywords": ["portfolio", "web-analytics"],
+  "author": "Malkiat Singh",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/malkiat8/malkiat-portfolio/issues"
+  },
+  "homepage": "https://github.com/malkiat8/malkiat-portfolio#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
