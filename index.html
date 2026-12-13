@@ -77,7 +77,19 @@ function imgFail(el){
         <a href="#portfolio" class="btn glass">See My Work</a>
       </div>
     </div>
-    <img src="profile_pic.jpeg" alt="Malkiat Singh, WordPress and Shopify developer" class="w-full max-w-md h-[480px] object-cover object-top rounded-3xl mx-auto border-2 border-purple-500/40">
+    <div class="relative w-full max-w-md mx-auto">
+      <div class="relative h-[480px] rounded-3xl overflow-hidden border-2 border-purple-500/40">
+        <img src="profile_pic.jpeg" alt="Malkiat Singh, WordPress and Shopify developer" class="w-full h-full object-cover object-top">
+        <div class="absolute bottom-4 inset-x-4 glass p-4 rounded-xl flex items-center justify-between gap-3">
+          <div><p class="text-xs font-bold font-display">Malkiat Singh</p><p class="text-[11px] text-slate-400">WordPress & Shopify Developer</p></div>
+          <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] font-mono font-bold">ONLINE</span>
+        </div>
+      </div>
+      <div class="absolute -bottom-10 -left-2 sm:-left-8 glass p-4 rounded-2xl flex items-center gap-3">
+        <i data-lucide="code-2" class="text-purple-400"></i>
+        <div><p class="text-xs font-bold font-display">End-to-End Delivery</p><p class="text-[10px] text-slate-400 font-mono">WordPress • Shopify • PHP</p></div>
+      </div>
+    </div>
   </div>
 </section>
 
