@@ -11,13 +11,11 @@
 <meta property="og:title" content="Malkiat Singh | WordPress & Shopify Developer">
 <meta property="og:description" content="Fast, mobile-friendly business websites and online stores.">
 <meta name="twitter:card" content="summary">
-<!-- Apna live domain daal kar in 3 lines ko uncomment karein
-<link rel="canonical" href="https://YOUR-DOMAIN/">
-<meta property="og:url" content="https://YOUR-DOMAIN/">
-<meta property="og:image" content="https://YOUR-DOMAIN/profile_pic.jpeg">
--->
+<link rel="canonical" href="https://malkiat-portfolio.vercel.app/">
+<meta property="og:url" content="https://malkiat-portfolio.vercel.app/">
+<meta property="og:image" content="https://malkiat-portfolio.vercel.app/profile_pic.jpeg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Malkiat Singh","jobTitle":"WordPress and Shopify Developer","email":"mailto:Malkiatsingh118@gmail.com","telephone":"+919816966383","address":{"@type":"PostalAddress","addressLocality":"Chandigarh","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/malkiat-singh1"],"knowsAbout":["WordPress","Shopify","WooCommerce","Website Speed Optimization"]}
+{"@context":"https://schema.org","@type":"Person","name":"Malkiat Singh","jobTitle":"WordPress & Shopify Developer","email":"mailto:Malkiatsingh118@gmail.com","telephone":"+919816966383","address":{"@type":"PostalAddress","addressLocality":"Chandigarh","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/malkiat-singh1"],"knowsAbout":["WordPress","Shopify","WooCommerce","Website Speed Optimization"]}
 </script>
 <script type="module">
 import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/dist/index.mjs';
@@ -41,13 +39,19 @@ section{scroll-margin-top:80px}
 .field{width:100%;padding:.875rem 1rem;border-radius:.75rem;background:#080B11;border:1px solid #1e293b;font-size:.875rem}
 .field:focus{outline:none;border-color:#a855f7}
 </style>
+<script>
+function imgFail(el){
+  if(!el.dataset.tried){el.dataset.tried=1;el.src='https://s.wordpress.com/mshots/v1/'+encodeURIComponent(el.dataset.url)+'?w=800&h=500';}
+  else el.remove();
+}
+</script>
 </head>
 <body class="font-sans">
 <header class="fixed top-0 inset-x-0 z-40 px-4 pt-4">
   <div class="max-w-7xl mx-auto glass rounded-2xl px-4 sm:px-6 py-3 flex items-center justify-between">
     <a href="#home" class="flex items-center gap-3">
       <span class="w-10 h-10 shrink-0 rounded-xl p-[1px] bg-gradient-to-tr from-purple-600 via-cyan-500 to-amber-400"><img src="profile_pic.jpeg" alt="Malkiat Singh" class="w-full h-full rounded-[11px] object-cover object-top"></span>
-      <span><b class="font-display block leading-none">Malkiat Singh</b><span class="text-[10px] font-mono uppercase text-cyan-400">Web Designer & Dev</span></span>
+      <span><b class="font-display block leading-none">Malkiat Singh</b><span class="text-[10px] font-mono uppercase text-cyan-400">WordPress & Shopify Dev</span></span>
     </a>
     <nav id="nav" class="hidden md:flex absolute md:static top-full inset-x-4 mt-2 md:mt-0 flex-col md:flex-row gap-5 md:gap-8 p-5 md:p-0 bg-cyber-card md:bg-transparent rounded-2xl text-xs font-mono uppercase text-slate-300">
       <a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
@@ -79,19 +83,60 @@ section{scroll-margin-top:80px}
 
 <section id="services" class="py-24 px-4"><div class="max-w-7xl mx-auto">
   <h2 class="h2">Web Development <span class="grad">Services</span></h2>
-  <div id="services-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  <div id="services-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="layout" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">WordPress Website Development</h3><p class="text-slate-400 text-sm">Custom business websites you can easily update.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="shopping-bag" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Shopify Store Development</h3><p class="text-slate-400 text-sm">Complete store setup, ready to sell.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="store" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">WooCommerce Development</h3><p class="text-slate-400 text-sm">Online stores built on WordPress.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="shopping-cart" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">eCommerce Website Development</h3><p class="text-slate-400 text-sm">Product catalog, cart and checkout.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="pen-tool" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Website Design &amp; Redesign</h3><p class="text-slate-400 text-sm">Modern design focused on enquiries and sales.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="blocks" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Elementor &amp; Divi Development</h3><p class="text-slate-400 text-sm">Flexible pages built with visual builders.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="zap" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Website Speed Optimization</h3><p class="text-slate-400 text-sm">Faster pages and a better visitor experience.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="palette" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Shopify Theme Customization</h3><p class="text-slate-400 text-sm">Theme changes to match your brand.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="mouse-pointer-click" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Landing Page Development</h3><p class="text-slate-400 text-sm">Focused pages for leads and campaigns.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="smartphone" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Responsive Website Design</h3><p class="text-slate-400 text-sm">Smooth on mobile, tablet and desktop.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="wrench" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Website Maintenance &amp; Support</h3><p class="text-slate-400 text-sm">Updates and regular care.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="bug" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Bug Fixing &amp; Troubleshooting</h3><p class="text-slate-400 text-sm">Errors found and fixed.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="credit-card" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Payment Gateway Integration</h3><p class="text-slate-400 text-sm">Secure online payments.</p></article>
+<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="database-backup" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">Website Migration &amp; Backup</h3><p class="text-slate-400 text-sm">Safe site moves and backups.</p></article>
+</div>
 </div></section>
 
 <section id="portfolio" class="py-24 px-4 bg-cyber-card/40"><div class="max-w-7xl mx-auto">
   <h2 class="h2">Website <span class="grad">Projects</span></h2>
-  <div id="filters" class="flex justify-center gap-3 mb-10 flex-wrap"></div>
-  <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+  <div id="filters" class="flex justify-center gap-3 mb-10 flex-wrap">
+<button data-cat="all" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-purple-600">All</button>
+<button data-cat="webapp" class="px-5 py-2.5 rounded-xl text-sm font-bold glass">Web Apps</button>
+<button data-cat="ecommerce" class="px-5 py-2.5 rounded-xl text-sm font-bold glass">eCommerce</button>
+<button data-cat="uiux" class="px-5 py-2.5 rounded-xl text-sm font-bold glass">Landing Pages</button>
+<button data-cat="marketing" class="px-5 py-2.5 rounded-xl text-sm font-bold glass">Marketing</button>
+</div>
+  <div id="projects-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article data-cat="ecommerce" class="glass hov rounded-3xl overflow-hidden"><img src="projects/noonshop.jpg" data-url="https://www.noonshop.com/" alt="Noon Shop website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Noon Shop</h3><p class="text-slate-400 text-sm">E-commerce storefront with product catalog and category browsing.</p><a href="https://www.noonshop.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Noon Shop</a></div></article>
+<article data-cat="uiux" class="glass hov rounded-3xl overflow-hidden"><img src="projects/michelle-gielan.jpg" data-url="https://michellegielan.com/" alt="Michelle Gielan website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Michelle Gielan</h3><p class="text-slate-400 text-sm">Personal brand website for a speaker and author.</p><a href="https://michellegielan.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Michelle Gielan</a></div></article>
+<article data-cat="ecommerce" class="glass hov rounded-3xl overflow-hidden"><img src="projects/tips-and-toes.jpg" data-url="https://www.tipsandtoes.com/" alt="Tips and Toes website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Tips and Toes</h3><p class="text-slate-400 text-sm">Nail and beauty brand website with product showcase.</p><a href="https://www.tipsandtoes.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Tips and Toes</a></div></article>
+<article data-cat="webapp" class="glass hov rounded-3xl overflow-hidden"><img src="projects/quitgo.jpg" data-url="https://quitgo.com/" alt="QuitGo website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">QuitGo</h3><p class="text-slate-400 text-sm">Modern web platform with a focused user journey.</p><a href="https://quitgo.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit QuitGo</a></div></article>
+<article data-cat="webapp" class="glass hov rounded-3xl overflow-hidden"><img src="projects/property-in-a-box.jpg" data-url="https://propertyinabox.com.au/" alt="Property in a Box website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Property in a Box</h3><p class="text-slate-400 text-sm">Property website with structured service pages.</p><a href="https://propertyinabox.com.au/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Property in a Box</a></div></article>
+<article data-cat="marketing" class="glass hov rounded-3xl overflow-hidden"><img src="projects/dominant-local.jpg" data-url="https://dominantlocal.com/" alt="Dominant Local website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Dominant Local</h3><p class="text-slate-400 text-sm">Local marketing agency website.</p><a href="https://dominantlocal.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Dominant Local</a></div></article>
+<article data-cat="webapp" class="glass hov rounded-3xl overflow-hidden"><img src="projects/henderson.jpg" data-url="https://henderson.drsha.com/" alt="Henderson (Dr. Sha) website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Henderson (Dr. Sha)</h3><p class="text-slate-400 text-sm">Course and program website.</p><a href="https://henderson.drsha.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Henderson (Dr. Sha)</a></div></article>
+<article data-cat="uiux" class="glass hov rounded-3xl overflow-hidden"><img src="projects/drsha-experience.jpg" data-url="https://experience.drsha.com/" alt="Dr. Sha Experience website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Dr. Sha Experience</h3><p class="text-slate-400 text-sm">Landing page focused on registrations.</p><a href="https://experience.drsha.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Dr. Sha Experience</a></div></article>
+<article data-cat="uiux" class="glass hov rounded-3xl overflow-hidden"><img src="projects/rise-the-movement.jpg" data-url="https://risethemovement.com/" alt="Rise The Movement website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Rise The Movement</h3><p class="text-slate-400 text-sm">Community website with a strong message.</p><a href="https://risethemovement.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Rise The Movement</a></div></article>
+<article data-cat="uiux" class="glass hov rounded-3xl overflow-hidden"><img src="projects/funnel.jpg" data-url="https://sites.leadconnectorhq.com/preview/JSOHL7ihxm9FsntQSNNY?notrack=true" alt="You&#x27;re Not Losing Control website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">You&#x27;re Not Losing Control</h3><p class="text-slate-400 text-sm">Funnel landing page built for lead capture.</p><a href="https://sites.leadconnectorhq.com/preview/JSOHL7ihxm9FsntQSNNY?notrack=true" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit You&#x27;re Not Losing Control</a></div></article>
+<article data-cat="webapp" class="glass hov rounded-3xl overflow-hidden"><img src="projects/digital-dentistry.jpg" data-url="https://academy.instituteofdigitaldentistry.com/" alt="Institute of Digital Dentistry website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">Institute of Digital Dentistry</h3><p class="text-slate-400 text-sm">Online academy for digital dentistry.</p><a href="https://academy.instituteofdigitaldentistry.com/" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit Institute of Digital Dentistry</a></div></article>
+</div>
 </div></section>
 
 <section id="skills" class="py-24 px-4"><div class="max-w-7xl mx-auto">
   <h2 class="h2">Skills & <span class="grad">Proficiency</span></h2>
   <div class="grid lg:grid-cols-2 gap-12 items-center">
-    <div id="skills-list" class="space-y-6"></div>
+    <div id="skills-list" class="space-y-6">
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>WordPress &amp; WooCommerce</span><span class="text-cyan-400">90%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:90%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>Shopify Development</span><span class="text-cyan-400">90%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:90%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>HTML5 &amp; Semantic Structure</span><span class="text-cyan-400">95%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:95%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>Tailwind CSS &amp; Responsive Layouts</span><span class="text-cyan-400">92%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:92%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>JavaScript (ES6+) &amp; DOM Manipulation</span><span class="text-cyan-400">88%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:88%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>React.js Components</span><span class="text-cyan-400">82%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:82%"></div></div></div>
+<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>Figma UI/UX Design &amp; Prototyping</span><span class="text-cyan-400">90%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:90%"></div></div></div>
+</div>
     <div class="glass p-8 sm:p-10 rounded-3xl space-y-6">
       <h3 class="text-2xl sm:text-3xl font-display font-bold">Why Work With <span class="grad">Malkiat Singh?</span></h3>
       <p class="text-slate-300 text-sm leading-relaxed">With 5+ years of web development experience, I build websites that load fast, look good on every device and turn visitors into business enquiries.</p>
@@ -107,7 +152,12 @@ section{scroll-margin-top:80px}
 <section id="contact" class="py-24 px-4 bg-cyber-card/50 border-t border-slate-800"><div class="max-w-7xl mx-auto">
   <h2 class="h2">Let's Build Something <span class="grad">Great</span></h2>
   <div class="grid lg:grid-cols-12 gap-12">
-    <div id="cards" class="lg:col-span-5 space-y-6"></div>
+    <div id="cards" class="lg:col-span-5 space-y-6">
+<a href="https://wa.me/919816966383" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="message-circle" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">WhatsApp Chat</b><span class="block truncate text-slate-400 text-xs font-mono">+91 9816966383</span></span></a>
+<a href="tel:+919816966383" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="phone-call" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">Phone Call</b><span class="block truncate text-slate-400 text-xs font-mono">+91 9816966383</span></span></a>
+<a href="mailto:Malkiatsingh118@gmail.com" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="mail" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">Direct Email</b><span class="block truncate text-slate-400 text-xs font-mono">Malkiatsingh118@gmail.com</span></span></a>
+<a href="https://www.linkedin.com/in/malkiat-singh1" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="user" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">LinkedIn</b><span class="block truncate text-slate-400 text-xs font-mono">in/malkiat-singh1</span></span></a>
+</div>
     <form action="https://formsubmit.co/malkiat.pinaxiz@gmail.com" method="POST" class="lg:col-span-7 glass p-6 sm:p-10 rounded-3xl space-y-5">
       <input type="hidden" name="_subject" value="New Project Inquiry!">
       <input type="hidden" name="_template" value="table">
@@ -116,7 +166,22 @@ section{scroll-margin-top:80px}
         <input class="field" name="name" required placeholder="Your name *" aria-label="Your name">
         <input class="field" type="email" name="email" required placeholder="Your email *" aria-label="Your email">
       </div>
-      <select class="field" name="project_type" id="type" aria-label="Project type"></select>
+      <select class="field" name="project_type" id="type" aria-label="Project type">
+<option>WordPress Website Development</option>
+<option>Shopify Store Development</option>
+<option>WooCommerce Development</option>
+<option>eCommerce Website Development</option>
+<option>Website Design &amp; Redesign</option>
+<option>Elementor &amp; Divi Development</option>
+<option>Website Speed Optimization</option>
+<option>Shopify Theme Customization</option>
+<option>Landing Page Development</option>
+<option>Responsive Website Design</option>
+<option>Website Maintenance &amp; Support</option>
+<option>Bug Fixing &amp; Troubleshooting</option>
+<option>Payment Gateway Integration</option>
+<option>Website Migration &amp; Backup</option>
+</select>
       <textarea class="field" name="message" rows="4" required placeholder="Briefly explain your project requirement *" aria-label="Message"></textarea>
       <button class="btn main-btn w-full">Submit Message <i data-lucide="send" class="w-4 h-4"></i></button>
     </form>
@@ -132,55 +197,14 @@ $('year').textContent=new Date().getFullYear();
 $('toggle').onclick=()=>$('nav').classList.toggle('hidden');
 document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>$('nav').classList.add('hidden'));
 
-const services=[
-['layout','WordPress Website Development','Custom business websites you can easily update.'],
-['shopping-bag','Shopify Store Development','Complete store setup, ready to sell.'],
-['store','WooCommerce Development','Online stores built on WordPress.'],
-['shopping-cart','eCommerce Website Development','Product catalog, cart and checkout.'],
-['pen-tool','Website Design & Redesign','Modern design focused on enquiries and sales.'],
-['blocks','Elementor & Divi Development','Flexible pages built with visual builders.'],
-['zap','Website Speed Optimization','Faster pages and a better visitor experience.'],
-['palette','Shopify Theme Customization','Theme changes to match your brand.'],
-['mouse-pointer-click','Landing Page Development','Focused pages for leads and campaigns.'],
-['smartphone','Responsive Website Design','Smooth on mobile, tablet and desktop.'],
-['wrench','Website Maintenance & Support','Updates and regular care.'],
-['bug','Bug Fixing & Troubleshooting','Errors found and fixed.'],
-['credit-card','Payment Gateway Integration','Secure online payments.'],
-['database-backup','Website Migration & Backup','Safe site moves and backups.']];
-$('services-grid').innerHTML=services.map(([i,t,d])=>`<article class="glass hov p-7 rounded-3xl space-y-3"><i data-lucide="${i}" class="w-8 h-8 text-cyan-400"></i><h3 class="text-lg font-bold font-display">${t}</h3><p class="text-slate-400 text-sm">${d}</p></article>`).join('');
-$('type').innerHTML=services.map(s=>`<option>${s[1]}</option>`).join('');
-
-$('skills-list').innerHTML=[['WordPress & WooCommerce',90],['Shopify Development',90],['HTML5 & Semantic Structure',95],['Tailwind CSS & Responsive Layouts',92],['JavaScript (ES6+) & DOM Manipulation',88],['React.js Components',82],['Figma UI/UX Design & Prototyping',90]].map(([n,v])=>`<div class="glass p-5 rounded-2xl space-y-3"><div class="flex justify-between text-xs font-mono font-bold"><span>${n}</span><span class="text-cyan-400">${v}%</span></div><div class="bg-slate-800 h-2.5 rounded-full"><div class="bg-gradient-to-r from-purple-500 to-cyan-400 h-full rounded-full" style="width:${v}%"></div></div></div>`).join('');
-
-$('cards').innerHTML=[['message-circle','WhatsApp Chat','+91 9816966383','https://wa.me/919816966383'],['phone-call','Phone Call','+91 9816966383','tel:+919816966383'],['mail','Direct Email','Malkiatsingh118@gmail.com','mailto:Malkiatsingh118@gmail.com'],['user','LinkedIn','in/malkiat-singh1','https://www.linkedin.com/in/malkiat-singh1']].map(([i,t,d,u])=>`<a href="${u}" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="${i}" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">${t}</b><span class="block truncate text-slate-400 text-xs font-mono">${d}</span></span><i data-lucide="arrow-up-right" class="w-5 h-5 text-slate-500"></i></a>`).join('');
-
-const labels={all:'All',webapp:'Web Apps',ecommerce:'eCommerce',uiux:'Landing Pages',marketing:'Marketing'};
-const P=(title,cat,file,url,desc)=>({title,cat,file,url,desc});
-const projects=[
-P('Noon Shop','ecommerce','noonshop','https://www.noonshop.com/','E-commerce storefront with product catalog and category browsing.'),
-P('Michelle Gielan','uiux','michelle-gielan','https://michellegielan.com/','Personal brand website for a speaker and author.'),
-P('Tips and Toes','ecommerce','tips-and-toes','https://www.tipsandtoes.com/','Nail and beauty brand website with product showcase.'),
-P('QuitGo','webapp','quitgo','https://quitgo.com/','Modern web platform with a focused user journey.'),
-P('Property in a Box','webapp','property-in-a-box','https://propertyinabox.com.au/','Property website with structured service pages.'),
-P('Dominant Local','marketing','dominant-local','https://dominantlocal.com/','Local marketing agency website.'),
-P('Henderson (Dr. Sha)','webapp','henderson','https://henderson.drsha.com/','Course and program website.'),
-P('Dr. Sha Experience','uiux','drsha-experience','https://experience.drsha.com/','Landing page focused on registrations.'),
-P('Rise The Movement','uiux','rise-the-movement','https://risethemovement.com/','Community website with a strong message.'),
-P("You're Not Losing Control",'uiux','funnel','https://sites.leadconnectorhq.com/preview/JSOHL7ihxm9FsntQSNNY?notrack=true','Funnel landing page built for lead capture.'),
-P('Institute of Digital Dentistry','webapp','digital-dentistry','https://academy.instituteofdigitaldentistry.com/','Online academy for digital dentistry.')];
-
-function imgFail(el){
-  if(!el.dataset.tried){el.dataset.tried=1;el.src='https://s.wordpress.com/mshots/v1/'+encodeURIComponent(el.dataset.url)+'?w=800&h=500';}
-  else el.remove();
-}
-function render(cat){
-  $('filters').innerHTML=Object.entries(labels).map(([k,l])=>`<button onclick="render('${k}')" class="px-5 py-2.5 rounded-xl text-sm font-bold ${k===cat?'bg-purple-600':'glass'}">${l}</button>`).join('');
-  $('projects-grid').innerHTML=projects.filter(p=>cat==='all'||p.cat===cat).map(p=>`<article class="glass hov rounded-3xl overflow-hidden"><img src="projects/${p.file}.jpg" data-url="${p.url}" alt="${p.title} website screenshot" loading="lazy" onerror="imgFail(this)" class="w-full aspect-[16/10] object-cover object-top"><div class="p-6 space-y-3"><h3 class="text-lg font-bold font-display">${p.title}</h3><p class="text-slate-400 text-sm">${p.desc}</p><a href="${p.url}" target="_blank" rel="noopener" class="text-purple-400 text-sm font-bold">Visit ${p.title}</a></div></article>`).join('');
-}
-render('all');
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{
+  const cat=b.dataset.cat;
+  document.querySelectorAll('#filters button').forEach(x=>{x.classList.toggle('bg-purple-600',x===b);x.classList.toggle('glass',x!==b);});
+  document.querySelectorAll('#projects-grid article').forEach(a=>a.classList.toggle('hidden',cat!=='all'&&a.dataset.cat!==cat));
+});
 if(window.lucide)lucide.createIcons();
 
-const titles=['WordPress Developer','Shopify Developer','eCommerce Website Builder','Speed Optimization Specialist'];
+const titles=['WordPress & Shopify Developer','eCommerce Developer','Website Speed Optimization Expert'];
 let t=0,c=0,del=false;
 (function type(){
   c+=del?-1:1;
