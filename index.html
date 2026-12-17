@@ -177,36 +177,42 @@ function imgFail(el){
 <a href="mailto:Malkiatsingh118@gmail.com" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="mail" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">Direct Email</b><span class="block truncate text-slate-400 text-xs font-mono">Malkiatsingh118@gmail.com</span></span></a>
 <a href="https://www.linkedin.com/in/malkiat-singh1" class="glass hov p-6 rounded-2xl flex items-center gap-4"><i data-lucide="user" class="w-6 h-6 shrink-0 text-cyan-400"></i><span class="flex-1 min-w-0"><b class="block font-display">LinkedIn</b><span class="block truncate text-slate-400 text-xs font-mono">in/malkiat-singh1</span></span></a>
 </div>
-    <form id="form" action="https://formsubmit.co/malkiat.pinaxiz@gmail.com" method="POST" class="lg:col-span-7 glass p-6 sm:p-10 rounded-3xl space-y-5">
-      <input type="hidden" name="_subject" value="New Project Inquiry!">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://malkiat-portfolio.vercel.app/?sent=1#contact">
-      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-      <p id="sent" class="hidden p-4 rounded-xl border border-emerald-500/40 bg-emerald-500/10 text-emerald-300 text-sm" role="status">Thank you! Your message has been sent. I will reply to your email soon.</p>
-      <div class="grid sm:grid-cols-2 gap-5">
-        <input class="field" id="f-name" name="name" required placeholder="Your name *" aria-label="Your name">
-        <input class="field" type="email" name="email" required placeholder="Your email *" aria-label="Your email">
-      </div>
-      <select class="field" name="project_type" id="type" aria-label="Project type">
-<option>WordPress Website Development</option>
-<option>Shopify Store Development</option>
-<option>WooCommerce Development</option>
-<option>eCommerce Website Development</option>
-<option>Website Design &amp; Redesign</option>
-<option>Elementor &amp; Divi Development</option>
-<option>Website Speed Optimization</option>
-<option>Shopify Theme Customization</option>
-<option>Landing Page Development</option>
-<option>Responsive Website Design</option>
-<option>Website Maintenance &amp; Support</option>
-<option>Bug Fixing &amp; Troubleshooting</option>
-<option>Payment Gateway Integration</option>
-<option>Website Migration &amp; Backup</option>
-</select>
-      <textarea class="field" name="message" rows="4" required placeholder="Briefly explain your project requirement *" aria-label="Message"></textarea>
-      <button class="btn main-btn w-full">Submit Message <i data-lucide="send" class="w-4 h-4"></i></button>
-    </form>
+    
+<form id="form" action="https://formsubmit.co/malkiat.pinaxiz@gmail.com" method="POST" class="lg:col-span-7 glass p-6 sm:p-10 rounded-3xl space-y-5">
+
+  <input type="hidden" name="_subject" value="New Project Inquiry!">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="https://malkiat-portfolio.vercel.app/?sent=1#contact">
+
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+
+  <div class="grid sm:grid-cols-2 gap-5">
+    <input class="field" type="text" name="name" required placeholder="Your name *">
+    <input class="field" type="email" name="email" required placeholder="Your email *">
+  </div>
+
+  <select class="field" name="project_type" required>
+    <option value="WordPress Website Development">WordPress Website Development</option>
+    <option value="Shopify Store Development">Shopify Store Development</option>
+    <option value="WooCommerce Development">WooCommerce Development</option>
+    <option value="eCommerce Website Development">eCommerce Website Development</option>
+    <option value="Website Design & Redesign">Website Design & Redesign</option>
+    <option value="Website Speed Optimization">Website Speed Optimization</option>
+    <option value="Shopify Theme Customization">Shopify Theme Customization</option>
+    <option value="Landing Page Development">Landing Page Development</option>
+    <option value="Website Maintenance & Support">Website Maintenance & Support</option>
+    <option value="Bug Fixing & Troubleshooting">Bug Fixing & Troubleshooting</option>
+  </select>
+
+  <textarea class="field" name="message" rows="4" required placeholder="Briefly explain your project requirement *"></textarea>
+
+  <button type="submit" class="btn main-btn w-full">
+    Submit Message <i data-lucide="send" class="w-4 h-4"></i>
+  </button>
+
+</form>
+
   </div>
 </div></section>
 </main>
